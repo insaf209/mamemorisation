@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://mamemorisation.com/en/">
 <link rel="alternate" hreflang="fr" href="https://mamemorisation.com/">
 <link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/">
+<link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/">
+<link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/">
+<link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/">
+<link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/">
 <link rel="alternate" hreflang="x-default" href="https://mamemorisation.com/">
 <meta name="apple-itunes-app" content="app-id=6828521150">
 <meta name="theme-color" content="#D0C9E4">
@@ -27,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700&family=Amiri:wght@400;700&display=swap">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Ma mémorisation","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","inLanguage":["fr","en","ar"],"description":"Memorize the Quran and revise every day: your revision ready each morning, a loop at your pace, and a garden where every surah becomes a tree. Hafs, Warsh and Qalun. Rated 4.9 on the App Store.","url":"https://mamemorisation.com/en/","image":"https://mamemorisation.com/images/icon.png","installUrl":"https://apps.apple.com/app/id6828521150","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","ratingCount":"90","bestRating":"5"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Ma mémorisation","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","inLanguage":["fr","en","ar","de","id","tr"],"description":"Memorize the Quran and revise every day: your revision ready each morning, a loop at your pace, and a garden where every surah becomes a tree. Hafs, Warsh and Qalun. Rated 4.9 on the App Store.","url":"https://mamemorisation.com/en/","image":"https://mamemorisation.com/images/icon.png","installUrl":"https://apps.apple.com/app/id6828521150","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","ratingCount":"90","bestRating":"5"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I revise the Quran with Ma mémorisation?","acceptedAnswer":{"@type":"Answer","text":"Every morning, your revision for the day is ready: your Jadid surahs come back every day, and your Qadim surahs are spread over a loop whose length you choose. If you prefer, you can also revise by pages, hizb or juz. You tick things off as you go."}},{"@type":"Question","name":"What do Jadid and Qadim mean?","acceptedAnswer":{"@type":"Answer","text":"Jadid are the surahs you learned recently: you revise them every day. Qadim are the older ones: they come back according to your loop. The app also has “Memorizing” and “To review”. When you tick the last verse of a surah, it moves to Jadid on its own."}},{"@type":"Question","name":"Which readings are available?","acceptedAnswer":{"@type":"Answer","text":"Hafs (Madinah or Indo-Pak mushaf), Warsh and Qalun, with the translation, your notes and your highlights."}},{"@type":"Question","name":"I already know some surahs, do I have to enter everything?","acceptedAnswer":{"@type":"Answer","text":"No: you add the surahs you already know in a few taps, and your first revision is ready."}},{"@type":"Question","name":"What happens if I miss a day?","acceptedAnswer":{"@type":"Answer","text":"You choose: pick up where you left off, catch up the next day, or move on."}},{"@type":"Question","name":"Can I test myself?","acceptedAnswer":{"@type":"Answer","text":"Yes: the app shows you a passage, you recite what comes next in your head, then you check. You choose the surahs and the number of questions."}},{"@type":"Question","name":"Is the app on Android?","acceptedAnswer":{"@type":"Answer","text":"Yes, on iPhone and iPad (App Store) and on Android (Google Play)."}},{"@type":"Question","name":"Do I need internet or an account?","acceptedAnswer":{"@type":"Answer","text":"No. Everything works without internet, and the account is optional: it only keeps your progress across devices."}},{"@type":"Question","name":"Which languages is the app in?","acceptedAnswer":{"@type":"Answer","text":"French, English, Arabic, German, Indonesian and Turkish."}},{"@type":"Question","name":"Are there ads?","acceptedAnswer":{"@type":"Answer","text":"No. No ads, no data selling, no tracking. Data is hosted in the European Union."}}]}</script>
 <style>
 /* Mise en page : chaque partie a sa propre forme (en-tête avec les montagnes dessinées, zoom sur l'écran du jour,
@@ -296,6 +300,16 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 44px; font-size:
 footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
 footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-decoration: underline; }
+
+.lang-menu { position: relative; }
+.lang-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 7px; font: 700 12px var(--font-body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary::after { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+.lang-menu[open] summary::after { transform: translateY(1px) rotate(-135deg); }
+.lang-menu ul { position: absolute; top: calc(100% + 8px); inset-inline-end: 0; z-index: 40; margin: 0; padding: 6px; list-style: none; min-width: 190px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.lang-menu a { display: block; padding: 9px 12px; border-radius: 9px; text-decoration: none; font-size: 15px; color: var(--ink); }
+.lang-menu a:hover { background: var(--bg); }
+.lang-menu a[aria-current] { font-weight: 700; }
 </style>
 </head>
 <body>
@@ -308,10 +322,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
       <a href="#avis"><span lang="fr">Avis</span><span lang="en">Reviews</span></a>
       <a href="../assistance.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
     </nav>
-    <div class="lang" role="group" aria-label="Langue / Language">
-      <button type="button" id="lang-fr" data-set="fr" aria-pressed="true">FR</button>
-      <button type="button" id="lang-en" data-set="en" aria-pressed="false">EN</button>
-    </div>
+    <details class="lang-menu"><summary aria-label="Language">EN</summary><ul><li><a href="../" hreflang="fr">Français</a></li><li><a href="./" hreflang="en" aria-current="page">English</a></li><li><a href="../ar/" hreflang="ar">العربية</a></li><li><a href="../de/" hreflang="de">Deutsch</a></li><li><a href="../id/" hreflang="id">Bahasa Indonesia</a></li><li><a href="../tr/" hreflang="tr">Türkçe</a></li></ul></details>
     <a class="btn btn-coral btn-nav" data-play="https://play.google.com/store/apps/details?id=com.mamemorisation.app" href="https://apps.apple.com/app/id6828521150" target="_blank" rel="noopener"><span lang="fr">Télécharger</span><span lang="en">Download</span></a>
   </div>
 </header>
@@ -343,7 +354,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
           </a>
         </div>
         <div class="qr">
-          <img src="../images/qr-app.svg" alt="Code QR pour télécharger l’appli" width="96" height="96">
+          <img src="../images/qr-app.svg" alt="QR code to download the app" width="96" height="96">
           <p lang="fr"><strong>Sur ordinateur ?</strong><br>Scanne ce code avec l’appareil photo de ton téléphone : il ouvre l’App Store sur iPhone, Google Play sur Android.</p>
           <p lang="en"><strong>On a computer?</strong><br>Scan this code with your phone camera: it opens the App Store on iPhone, Google Play on Android.</p>
         </div>
@@ -355,7 +366,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
   </section>
 
   <!-- 2. Citations -->
-  <section class="quotes" aria-label="Avis / Reviews">
+  <section class="quotes" aria-label="Reviews">
     <div class="wrap">
       <figure class="quote"><p>« J’ai supprimé 3 voire 4 applications tant celle-ci est complète ! »</p><span>Paulineg_a · App Store</span></figure>
       <figure class="quote"><p>« Tant sur le fond que sur la forme, tout est pensé pour nous accompagner. »</p><span>Imrhanna · App Store</span></figure>
@@ -398,12 +409,12 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
       <p class="lead" lang="fr">Fais glisser pour voir la différence. Une révision, et l’arbre reprend vie.</p>
       <p class="lead" lang="en">Slide to see the difference. One revision, and the tree comes back to life.</p>
       <div class="compare" id="compare">
-        <img src="../images/jardin-vert.jpg" alt="Le jardin quand tout est révisé : des arbres verts." width="814" height="667">
-        <img class="dry" src="../images/jardin-sec.jpg" alt="Le même jardin avec des sourates oubliées : plusieurs arbres desséchés." width="814" height="667">
+        <img src="../images/jardin-vert.jpg" alt="The garden when everything is revised: green trees." width="814" height="667">
+        <img class="dry" src="../images/jardin-sec.jpg" alt="The same garden with forgotten surahs: several dried-up trees." width="814" height="667">
         <span class="bar"></span><span class="knob" aria-hidden="true">‹ ›</span>
         <span class="lbl l1" lang="fr">Révisé</span><span class="lbl l1" lang="en">Revised</span>
         <span class="lbl l2" lang="fr">Oublié</span><span class="lbl l2" lang="en">Forgotten</span>
-        <input type="range" id="compare-range" min="0" max="100" value="50" aria-label="Comparer le jardin révisé et le jardin oublié">
+        <input type="range" id="compare-range" min="0" max="100" value="50" aria-label="Compare the revised garden and the forgotten garden">
       </div>
     </div>
   </section>
@@ -447,7 +458,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
         <div class="cell c-night">
           <h3 lang="fr">De jour comme de nuit</h3><h3 lang="en">By day and by night</h3>
           <p lang="fr">Le jardin suit le mode sombre de ton téléphone.</p><p lang="en">The garden follows your phone’s dark mode.</p>
-          <div class="pic"><img src="../images/jardin-nuit.jpg" alt="Le jardin la nuit, la petite maison éclairée." width="814" height="667"></div>
+          <div class="pic"><img src="../images/jardin-nuit.jpg" alt="The garden at night, the little house lit up." width="814" height="667"></div>
         </div>
       </div>
     </div>
@@ -579,7 +590,11 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
       <a href="../assistance.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
       <a href="../confidentialite.html" lang="fr">Confidentialité</a>
       <a href="../privacy.html" lang="en">Privacy</a>
-      <a class="other-lang" href="../"><span lang="fr">English</span><span lang="en">Français</span></a>
+      <a href="../" hreflang="fr">Français</a>
+      <a href="../ar/" hreflang="ar">العربية</a>
+      <a href="../de/" hreflang="de">Deutsch</a>
+      <a href="../id/" hreflang="id">Bahasa Indonesia</a>
+      <a href="../tr/" hreflang="tr">Türkçe</a>
       <a href="https://www.instagram.com/mamemorisation/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://mamemorisation.beehiiv.com" target="_blank" rel="noopener">Newsletter</a>
     </nav>
@@ -592,8 +607,7 @@ if (/Android/i.test(navigator.userAgent)) document.querySelectorAll('[data-play]
   var root = document.documentElement;
   function setLang(l) {
     root.lang = l;
-    document.getElementById('lang-fr').setAttribute('aria-pressed', l === 'fr');
-    document.getElementById('lang-en').setAttribute('aria-pressed', l === 'en');
+    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === l); });
     try { localStorage.setItem('lang', l); } catch (e) {}
     // Une seule image par place : on change son adresse selon la langue (la page ne charge pas les deux versions)
     document.querySelectorAll('img.i18n').forEach(function (img) {
@@ -636,5 +650,10 @@ if (/Android/i.test(navigator.userAgent)) document.querySelectorAll('[data-play]
 })();
 </script>
 
+<script>
+document.addEventListener('click', function (e) {
+  document.querySelectorAll('.lang-menu[open]').forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+});
+</script>
 </body>
 </html>
