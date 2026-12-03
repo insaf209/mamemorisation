@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://mamemorisation.com/">
 <link rel="alternate" hreflang="fr" href="https://mamemorisation.com/">
 <link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/">
+<link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/">
+<link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/">
+<link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/">
+<link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/">
 <link rel="alternate" hreflang="x-default" href="https://mamemorisation.com/">
 <meta name="apple-itunes-app" content="app-id=6828521150">
 <meta name="theme-color" content="#D0C9E4">
@@ -27,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700&family=Amiri:wght@400;700&display=swap">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Ma mémorisation","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","inLanguage":["fr","en","ar"],"description":"Mémorise le Coran et révise chaque jour : ta révision prête chaque matin, une boucle à ton rythme, et un jardin où chaque sourate devient un arbre. Hafs, Warsh et Qalun. Noté 4,9 sur l’App Store.","url":"https://mamemorisation.com/","image":"https://mamemorisation.com/images/icon.png","installUrl":"https://apps.apple.com/app/id6828521150","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","ratingCount":"90","bestRating":"5"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Ma mémorisation","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","inLanguage":["fr","en","ar","de","id","tr"],"description":"Mémorise le Coran et révise chaque jour : ta révision prête chaque matin, une boucle à ton rythme, et un jardin où chaque sourate devient un arbre. Hafs, Warsh et Qalun. Noté 4,9 sur l’App Store.","url":"https://mamemorisation.com/","image":"https://mamemorisation.com/images/icon.png","installUrl":"https://apps.apple.com/app/id6828521150","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","ratingCount":"90","bestRating":"5"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment réviser le Coran avec Ma mémorisation ?","acceptedAnswer":{"@type":"Answer","text":"Chaque matin, ta révision du jour est prête : tes sourates Jadid reviennent tous les jours, et tes sourates Qadim sont réparties sur une boucle dont tu choisis le nombre de jours. Si tu préfères, tu peux aussi réviser par pages, hizb ou juz. Tu coches au fur et à mesure."}},{"@type":"Question","name":"Que veulent dire Jadid et Qadim ?","acceptedAnswer":{"@type":"Answer","text":"Jadid, ce sont les sourates apprises récemment : on les révise chaque jour. Qadim, ce sont les plus anciennes : elles reviennent selon ta boucle. L’appli a aussi « En mémorisation » et « À revoir ». Quand tu coches le dernier verset d’une sourate, elle passe toute seule dans Jadid."}},{"@type":"Question","name":"Quelles lectures sont disponibles ?","acceptedAnswer":{"@type":"Answer","text":"Hafs (mushaf de Médine ou indo-pakistanais), Warsh et Qalun, avec la traduction, tes notes et tes surlignages."}},{"@type":"Question","name":"Je connais déjà des sourates, je dois tout ressaisir ?","acceptedAnswer":{"@type":"Answer","text":"Non : tu ranges en quelques touches les sourates que tu connais déjà, et ta première révision est prête."}},{"@type":"Question","name":"Que se passe-t-il si je rate un jour ?","acceptedAnswer":{"@type":"Answer","text":"C’est toi qui choisis : reprendre où tu en étais, rattraper le lendemain, ou passer à la suite."}},{"@type":"Question","name":"Est-ce que je peux me tester ?","acceptedAnswer":{"@type":"Answer","text":"Oui : l’appli te montre un passage, tu récites la suite dans ta tête, puis tu vérifies. Tu choisis les sourates et le nombre de questions."}},{"@type":"Question","name":"L’appli existe sur Android ?","acceptedAnswer":{"@type":"Answer","text":"Oui, sur iPhone et iPad (App Store) et sur Android (Google Play)."}},{"@type":"Question","name":"Faut-il internet ou un compte ?","acceptedAnswer":{"@type":"Answer","text":"Non. Tout marche sans internet, et le compte est facultatif : il sert seulement à garder ta progression d’un appareil à l’autre."}},{"@type":"Question","name":"Dans quelles langues est l’appli ?","acceptedAnswer":{"@type":"Answer","text":"Français, anglais, arabe, allemand, indonésien et turc."}},{"@type":"Question","name":"Y a-t-il de la publicité ?","acceptedAnswer":{"@type":"Answer","text":"Non. Pas de publicité, pas de revente de données, pas de suivi. Les données sont hébergées dans l’Union européenne."}}]}</script>
 <style>
 /* Mise en page : chaque partie a sa propre forme (en-tête avec les montagnes dessinées, zoom sur l'écran du jour,
@@ -296,6 +300,16 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 44px; font-size:
 footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
 footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-decoration: underline; }
+
+.lang-menu { position: relative; }
+.lang-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 7px; font: 700 12px var(--font-body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary::after { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+.lang-menu[open] summary::after { transform: translateY(1px) rotate(-135deg); }
+.lang-menu ul { position: absolute; top: calc(100% + 8px); inset-inline-end: 0; z-index: 40; margin: 0; padding: 6px; list-style: none; min-width: 190px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.lang-menu a { display: block; padding: 9px 12px; border-radius: 9px; text-decoration: none; font-size: 15px; color: var(--ink); }
+.lang-menu a:hover { background: var(--bg); }
+.lang-menu a[aria-current] { font-weight: 700; }
 </style>
 </head>
 <body>
@@ -308,10 +322,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
       <a href="#avis"><span lang="fr">Avis</span><span lang="en">Reviews</span></a>
       <a href="assistance.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
     </nav>
-    <div class="lang" role="group" aria-label="Langue / Language">
-      <button type="button" id="lang-fr" data-set="fr" aria-pressed="true">FR</button>
-      <button type="button" id="lang-en" data-set="en" aria-pressed="false">EN</button>
-    </div>
+    <details class="lang-menu"><summary aria-label="Langue">FR</summary><ul><li><a href="./" hreflang="fr" aria-current="page">Français</a></li><li><a href="en/" hreflang="en">English</a></li><li><a href="ar/" hreflang="ar">العربية</a></li><li><a href="de/" hreflang="de">Deutsch</a></li><li><a href="id/" hreflang="id">Bahasa Indonesia</a></li><li><a href="tr/" hreflang="tr">Türkçe</a></li></ul></details>
     <a class="btn btn-coral btn-nav" data-play="https://play.google.com/store/apps/details?id=com.mamemorisation.app" href="https://apps.apple.com/app/id6828521150" target="_blank" rel="noopener"><span lang="fr">Télécharger</span><span lang="en">Download</span></a>
   </div>
 </header>
@@ -355,7 +366,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
   </section>
 
   <!-- 2. Citations -->
-  <section class="quotes" aria-label="Avis / Reviews">
+  <section class="quotes" aria-label="Avis">
     <div class="wrap">
       <figure class="quote"><p>« J’ai supprimé 3 voire 4 applications tant celle-ci est complète ! »</p><span>Paulineg_a · App Store</span></figure>
       <figure class="quote"><p>« Tant sur le fond que sur la forme, tout est pensé pour nous accompagner. »</p><span>Imrhanna · App Store</span></figure>
@@ -579,7 +590,11 @@ footer a { text-decoration: none; } footer a:hover { color: var(--ink); text-dec
       <a href="assistance.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
       <a href="confidentialite.html" lang="fr">Confidentialité</a>
       <a href="privacy.html" lang="en">Privacy</a>
-      <a class="other-lang" href="en/"><span lang="fr">English</span><span lang="en">Français</span></a>
+      <a href="en/" hreflang="en">English</a>
+      <a href="ar/" hreflang="ar">العربية</a>
+      <a href="de/" hreflang="de">Deutsch</a>
+      <a href="id/" hreflang="id">Bahasa Indonesia</a>
+      <a href="tr/" hreflang="tr">Türkçe</a>
       <a href="https://www.instagram.com/mamemorisation/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://mamemorisation.beehiiv.com" target="_blank" rel="noopener">Newsletter</a>
     </nav>
@@ -592,8 +607,7 @@ if (/Android/i.test(navigator.userAgent)) document.querySelectorAll('[data-play]
   var root = document.documentElement;
   function setLang(l) {
     root.lang = l;
-    document.getElementById('lang-fr').setAttribute('aria-pressed', l === 'fr');
-    document.getElementById('lang-en').setAttribute('aria-pressed', l === 'en');
+    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === l); });
     try { localStorage.setItem('lang', l); } catch (e) {}
     // Une seule image par place : on change son adresse selon la langue (la page ne charge pas les deux versions)
     document.querySelectorAll('img.i18n').forEach(function (img) {
@@ -636,5 +650,10 @@ if (/Android/i.test(navigator.userAgent)) document.querySelectorAll('[data-play]
 })();
 </script>
 
+<script>
+document.addEventListener('click', function (e) {
+  document.querySelectorAll('.lang-menu[open]').forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+});
+</script>
 </body>
 </html>

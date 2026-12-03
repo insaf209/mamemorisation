@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://mamemorisation.com/</loc><lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/></url>
-  <url><loc>https://mamemorisation.com/en/</loc><lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/></url>
-  <url><loc>https://mamemorisation.com/assistance.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://mamemorisation.com/confidentialite.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://mamemorisation.com/privacy.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://mamemorisation.com/privacy-ar.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://mamemorisation.com/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/><xhtml:link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/"/><xhtml:link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/"/><xhtml:link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/"/></url>
+  <url><loc>https://mamemorisation.com/en/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/><xhtml:link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/"/><xhtml:link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/"/><xhtml:link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/"/></url>
+  <url><loc>https://mamemorisation.com/ar/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/><xhtml:link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/"/><xhtml:link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/"/><xhtml:link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/"/></url>
+  <url><loc>https://mamemorisation.com/de/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/><xhtml:link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/"/><xhtml:link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/"/><xhtml:link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/"/></url>
+  <url><loc>https://mamemorisation.com/id/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/><xhtml:link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/"/><xhtml:link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/"/><xhtml:link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/"/></url>
+  <url><loc>https://mamemorisation.com/tr/</loc><lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mamemorisation.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://mamemorisation.com/en/"/><xhtml:link rel="alternate" hreflang="ar" href="https://mamemorisation.com/ar/"/><xhtml:link rel="alternate" hreflang="de" href="https://mamemorisation.com/de/"/><xhtml:link rel="alternate" hreflang="id" href="https://mamemorisation.com/id/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mamemorisation.com/tr/"/></url>
+  <url><loc>https://mamemorisation.com/assistance.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://mamemorisation.com/confidentialite.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://mamemorisation.com/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://mamemorisation.com/privacy-ar.html</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>
