@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ma mémorisation · Un cadeau pour toi</title>
+<meta property="og:title" content="Un cadeau pour toi">
+<meta property="og:description" content="Ma mémorisation">
+<meta property="og:image" content="https://mamemorisation.com/images/icon.png">
+<link rel="icon" href="../images/icon.png">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; background: #F4F2FA; color: #23264A; font: 17px/1.55 -apple-system, system-ui, sans-serif; text-align: center; padding: 32px 24px; box-sizing: border-box; }
+main { max-width: 360px; width: 100%; }
+img { width: 84px; height: 84px; border-radius: 20px; }
+h1 { font-size: 27px; line-height: 1.25; margin: 22px 0 8px; }
+p { margin: 0; color: #5F628A; }
+.b { display: block; margin: 26px 0 0; padding: 16px 18px; border-radius: 999px; background: #D9ECF4; color: #2F6E8C; font-weight: 700; text-decoration: none; }
+.b.soft { background: #fff; color: #23264A; margin-top: 16px; }
+.code { margin-top: 14px; font-size: 15px; }
+.code b { color: #23264A; letter-spacing: 1px; direction: ltr; unicode-bidi: isolate; }
+h2 { font-size: 17px; margin: 44px 0 4px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+<img src="../images/icon.png" alt="">
+<h1 data-t="0"></h1>
+<p data-t="1"></p>
+<a class="b" id="open" data-t="2" href="#"></a>
+<p id="phone" data-t="7" style="margin-top:26px" hidden></p>
+<p class="code" id="codeline"><span data-t="6"></span> : <b id="code"></b></p>
+<div id="get">
+<h2 data-t="3"></h2>
+<p data-t="4"></p>
+<a class="b soft" data-t="5" href="../app/"></a>
+</div>
+</main>
+<script>
+var T = {"fr":["Tu as reçu un cadeau","Un décor pour ton jardin dans Ma mémorisation, l’appli pour mémoriser le Coran.","Ouvrir mon cadeau","Tu n’as pas encore l’appli ?","Télécharge-la, passe les pages de bienvenue, puis reviens ici ouvrir ton cadeau.","Télécharger l’appli","Ton code","Ouvre ce lien sur ton téléphone."],"en":["You’ve received a gift","Something for your garden in Ma mémorisation, the app for memorizing the Quran.","Open my gift","Don’t have the app yet?","Download it, go through the welcome pages, then come back here to open your gift.","Download the app","Your code","Open this link on your phone."],"ar":["وصلتك هدية","ديكور لحديقتك في Ma mémorisation، تطبيق حفظ القرآن.","افتح هديتي","ليس لديك التطبيق بعد؟","حمّله وتجاوز صفحات الترحيب، ثم عد إلى هنا لتفتح هديتك.","تحميل التطبيق","رمزك","افتح هذا الرابط على هاتفك."],"de":["Du hast ein Geschenk bekommen","Etwas für deinen Garten in Ma mémorisation, der App zum Auswendiglernen des Korans.","Mein Geschenk öffnen","Du hast die App noch nicht?","Lade sie herunter, geh durch die Willkommensseiten und komm dann hierher zurück, um dein Geschenk zu öffnen.","App herunterladen","Dein Code","Öffne diesen Link auf deinem Handy."],"id":["Kamu menerima hadiah","Sesuatu untuk tamanmu di Ma mémorisation, aplikasi untuk menghafal Al-Qur’an.","Buka hadiahku","Belum punya aplikasinya?","Unduh, lewati halaman sambutan, lalu kembali ke sini untuk membuka hadiahmu.","Unduh aplikasi","Kodemu","Buka tautan ini di ponselmu."],"tr":["Bir hediye aldın","Kur’an ezberleme uygulaması Ma mémorisation’daki bahçen için bir süs.","Hediyemi aç","Uygulama henüz sende yok mu?","İndir, karşılama sayfalarını geç, sonra hediyeni açmak için buraya dön.","Uygulamayı indir","Kodun","Bu bağlantıyı telefonunda aç."]};
+var langs = navigator.languages || [navigator.language || 'en'];
+var lang = 'en';
+for (var i = 0; i < langs.length; i++) { var l = langs[i].slice(0, 2).toLowerCase(); if (l === 'in') l = 'id'; if (T[l]) { lang = l; break; } }
+document.documentElement.lang = lang;
+if (lang === 'ar') document.documentElement.dir = 'rtl';
+document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T[lang][+e.dataset.t]; });
+var ua = navigator.userAgent;
+var phone = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+function show() {
+  var code = decodeURIComponent(location.hash).replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 8);
+  var ok = code.length === 8;
+  document.getElementById('code').textContent = code.slice(0, 4) + '-' + code.slice(4);
+  document.getElementById('codeline').hidden = !ok;
+  document.getElementById('open').hidden = !phone;
+  document.getElementById('phone').hidden = phone;
+  document.getElementById('open').href = 'mamemorisation:///cadeau' + (ok ? '?code=' + code : '');
+}
+show();
+addEventListener('hashchange', show);
+</script>
+</body>
+</html>
